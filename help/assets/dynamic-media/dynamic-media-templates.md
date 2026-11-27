@@ -533,6 +533,8 @@ Once these settings are enabled, you can import a PSD file to generate a Dynamic
 
 ### Convert a PSD to a Dynamic Media template {#convert-a-psd-to-a-dynamic-media-template}
 
+Before uploading the PSD file to AEM, convert it to 8-bit if it uses 16-bit or 32-bit color depth.
+
 1. In AEM, select **[!UICONTROL Dynamic Media Templates]**.
 1. Navigate to the folder where you want to import the PSD file.
 1. Select **[!UICONTROL Import PSD]**.
@@ -601,6 +603,8 @@ A new Dynamic Media template is then generated.
 ### PSD file recommendations {#psd-file-recommendations}
 
 For best results when converting a PSD file to a Dynamic Media template, follow these recommendations:
+
+* **Use 8-bit PSD files:** Use 8-bit PSD files for Dynamic Media template creation. As a best practice, convert 16-bit or 32-bit PSD files to 8-bit before uploading them.
 
 * **Use a single page or artboard:** PSD to Dynamic Media template conversion supports a single page or artboard. PSD files with multiple pages or artboards may result in an incomplete or incorrect template.
 
