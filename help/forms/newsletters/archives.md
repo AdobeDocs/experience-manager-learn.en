@@ -45,5 +45,6 @@ Our monthly Experience League Content Newsletters are available for download on 
 | [August](assets/Aug-2026.pdf)|
 | [September](assets/Sept-2026.pdf)|
 | [October](assets/Oct-2026.pdf)|
+| [October](assets/Nov-2026.pdf)|
 
 
