@@ -360,6 +360,8 @@ nudge: true
         + [1- Introduction](./forms/embed-pdf-component/introduction.md)
         + [2- Integrate the component](./forms/embed-pdf-component/integrate.md)
         + [3 - Using the component](./forms/embed-pdf-component/using-the-component.md)
+    + Address-Auto-Complete{#address-auto-complete}
+        + [Implementation](./forms/address-auto-complete/introduction.md)
     + Render Adaptive Forms Headlessly{#render-adaptive-forms-headlessly}
         + [Implementation overview](./forms/render-adaptive-forms-headlessly/introduction.md)
     + Generic Map Component{#generic-map-component}
