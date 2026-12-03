@@ -76,7 +76,7 @@ Some of the key features include:
 * **[!DNL Dynamic Media] URL Support:** Use [!DNL Dynamic Media] URLs for templates, integrating personalized values from Adobe and non-Adobe applications.
 * **Layer Visibility Control:** Dynamically hide or show layers as needed.
 * **Smart Text Resizing:** Automatically adjust text size to fit designated areas.
-* **Countdown Timer Layer:** Add countdown timers to templates and configure their end time, display units (Days, Hours, Mins, Seconds), suffix, fallback text, and CTA.
+* **Countdown Timer Layer:** Add countdown timers to templates and configure their end time, display units (Days, Hours, Mins, Seconds), suffix, fallback text, and CTA. When the seconds component is enabled, the timer renders as an animated GIF.
 
 Some of the key benefits of [!DNL Dynamic Media] templates include:
 
@@ -351,7 +351,9 @@ Configure the countdown timer settings using the **[!UICONTROL Timer]** section 
 
 Use the following options:
 
-* **Days, Hours, Mins, Secs** – Enable or disable specific time units to control which values appear in the countdown timer. When enabled, the selected units display in the countdown timer.
+* **Days, Hours, Mins, Secs** – Enable or disable specific time units to control which values appear in the countdown timer. When enabled, the selected units display in the countdown timer. When the **Secs** component is enabled, the countdown timer renders as an animated GIF with a 60-second duration. If the **Secs** component is disabled, the timer renders as a static image.
+
+  ![Animated countdown timer showing the seconds countdown](./assets/templates/count-timer.gif)
 
 * **Suffix** – Specify additional text displayed after each enabled time unit. For example, you can use suffix values such as "d", "h", or "m", or separators such as ":" to customize the display format.
 
