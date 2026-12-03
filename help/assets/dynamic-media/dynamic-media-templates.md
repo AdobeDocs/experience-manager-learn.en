@@ -353,6 +353,8 @@ Use the following options:
 
 * **Days, Hours, Mins, Secs** – Enable or disable specific time units to control which values appear in the countdown timer. When enabled, the selected units display in the countdown timer. When the **Secs** component is enabled, the countdown timer renders as an animated GIF with a 60-second duration. If the **Secs** component is disabled, the timer renders as a static image.
 
+  ![Animated countdown timer showing the seconds countdown](./assets/templates/count-timer.gif)
+
 * **Suffix** – Specify additional text displayed after each enabled time unit. For example, you can use suffix values such as "d", "h", or "m", or separators such as ":" to customize the display format.
 
 * **End Time (Epoch)** – Specifies the exact expiration date and time of the countdown timer. The countdown updates dynamically and displays the remaining time until the specified end time. 
