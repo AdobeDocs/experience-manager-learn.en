@@ -356,6 +356,10 @@ nudge: true
         + [4 - AJO Events](./forms/form-completion-reminder/create-custom-events-ajo.md)
         + [5 - Create Journey](./forms/form-completion-reminder/create-journey.md)
         + [6 - Create AEM Page](./forms/form-completion-reminder/create-page-form.md)
+    + Enhance choice components{#enhance-choice-components}
+        + [Display icons in choice components](./forms/enhance-choice-components/introduction.md)
+        + [Display options as selectable cards and star ratings](./forms/enhance-choice-components/cards-star-ratings.md)
+        
     + Embed-PDF-Componenet{#embed-pdf-component}
         + [1- Introduction](./forms/embed-pdf-component/introduction.md)
         + [2- Integrate the component](./forms/embed-pdf-component/integrate.md)
