@@ -83,6 +83,7 @@ version: Experience Manager 6.4, Experience Manager 6.5, Experience Manager as a
   + [Content Fragments vs. Experience Fragments](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html){target=_blank}
 + Edge Delivery Services{#edge-delivery-services}
   + [Overview](./edge-delivery-services/overview.md)
+  + [Experience Modernization Agent](./edge-delivery-services/experience-modernization-agent.md)
   + Developing{#developing}
     + [Prerequisites](edge-delivery-services/developing/prerequisites.md)
     + [AEM boilerplate](edge-delivery-services/developing/aem-boilerplate.md)
