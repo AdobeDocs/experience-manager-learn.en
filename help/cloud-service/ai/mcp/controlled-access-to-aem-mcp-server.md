@@ -30,7 +30,7 @@ topic_v2:
 
 The AEM MCP (Model Context Protocol) server enables MCP clients and agentic applications to discover and invoke AEM capabilities using natural language.
 
-In this article, an _MCP client_ is a tool such as Visual Studio Code, ChatGPT, or Claude that connects to the AEM MCP server. An _agentic application_ is an application or agent you build that uses AEM MCP. An AEM MCP _capability_, such as AEM MCP Sites, is a group of related MCP _tools_ that these clients and applications can invoke.
+In this article, an _MCP client_ is a tool such as Visual Studio Code, ChatGPT, or Claude that connects to the AEM MCP server. An _agentic application_ is an application or agent you build that uses AEM MCP server. An AEM MCP _capability_, such as AEM MCP Sites, is a group of related MCP _tools_ that these clients and applications can invoke.
 
 Depending on your requirements and organizational security policies, you can connect to the AEM MCP server using **standard access** or **controlled access**.
 
@@ -40,6 +40,8 @@ _Controlled access_ enables specific AEM MCP capabilities, such as AEM MCP Sites
 
 ## Understand AEM MCP access models
 
+The diagram below compares standard and controlled access to the AEM MCP server.
+
 ![Logical comparison of standard and controlled AEM MCP access](./assets/aem-mcp-access-models.png)
 
 >[!NOTE]
@@ -47,6 +49,8 @@ _Controlled access_ enables specific AEM MCP capabilities, such as AEM MCP Sites
 > Controlled access is an **additional security option**, not a prerequisite for standard AEM MCP connections. Registering OAuth credentials does not automatically restrict the signed-in user's AEM content permissions or disable other standard MCP connections.
 
 ### Compare access models
+
+The table below summarizes the differences between the three connection options.
 
 | | Adobe-provided connector | Direct MCP connection | Customer-managed OAuth connection |
 |---|---|---|---|
@@ -65,7 +69,7 @@ Controlled access combines three layers: application authorization through regis
 
 ## When to use controlled access
 
-Controlled access is particularly useful when building enterprise agentic applications that need more control than a signed-in MCP client provides. For everyday practitioner workflows, standard access may be sufficient if it meets your organization's security requirements.
+Controlled access is particularly useful when building enterprise agentic applications that need more control. For everyday practitioner workflows, standard access may be sufficient if it meets your organization's security requirements.
 
 ### What you control
 
@@ -78,6 +82,10 @@ Controlled access is particularly useful when building enterprise agentic applic
 | **Execution identity** | A dedicated technical account with permissions appropriate to the integration, or a signed-in user whose existing AEM permissions govern content operations |
 
 ### Example scenarios
+
+The following table outlines three example scenarios, the authentication method used, and the identity and AEM permissions that govern each connection.
+
+The AEM MCP Sites capability here is for illustration purposes; you can use one or more AEM MCP capabilities depending on your application's needs.
 
 | Scenario | Authentication | Execution identity and AEM permissions |
 |---|---|---|
@@ -103,13 +111,13 @@ Choose a credential type supported by your MCP client or application. The exampl
 
 This tutorial uses existing MCP clients and the **AEM MCP Sites** card to demonstrate the three authentication flows without building a custom application.
 
-The same patterns apply to custom integrations that support the corresponding OAuth flows. For other AEM MCP capabilities, select the appropriate API card and a credential type supported by that card.
+The same patterns apply to custom integrations that support the corresponding OAuth flows. For other AEM MCP capabilities, select the appropriate MCP capability card and a credential type.
 
 You learn how to:
 
 - Add an AEM MCP card to an Adobe Developer Console project.
 - Configure OAuth Server-to-Server, OAuth Web App, or OAuth Single-Page App credentials.
-- Connect to AEM MCP using Visual Studio Code, ChatGPT, or Claude.
+- Connect to AEM MCP server using Visual Studio Code, ChatGPT, or Claude.
 - Verify that only configured capabilities are available and that AEM permissions govern access.
 
 ## Prerequisites
@@ -136,7 +144,7 @@ You learn how to:
 
    ![Select the AEM MCP Sites card](./assets/aem-mcp-select-sites-api.png)
 
-1. Next, configure the OAuth credentials. From the next section, select the tab for your authentication method and follow the steps to configure the credentials and connect to AEM MCP.
+1. Next, configure the OAuth credentials. From the next section, select the tab for your authentication method and follow the steps to configure the credentials and connect to AEM MCP server.
 
 This tutorial uses one Adobe Developer Console project to demonstrate all three credential types. 
 
@@ -279,6 +287,8 @@ Use OAuth Web App when a registered application needs to access AEM on behalf of
    | Redirect URI pattern | `https://chatgpt\.com/connector/oauth/` |
 
    Replace `<connector-id>` with the actual value from ChatGPT. The pattern shown is the one used in this tutorial's example; restrict the pattern to the exact callback or narrowest supported match wherever possible.
+
+   ![Configure redirect URI settings in Adobe Developer Console](./assets/aem-mcp-webapp-redirect-uri.png)
 
 1. Review the settings and click **Save configured API**.
 
