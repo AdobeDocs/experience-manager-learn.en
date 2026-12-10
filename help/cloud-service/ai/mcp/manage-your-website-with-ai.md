@@ -1,5 +1,6 @@
 ---
 title: Manage your website with the help of AI
+hold: true
 description: Learn how to update a page and its linked content fragment, publish the changes, and roll them back, all through natural language prompts with the AEM MCP Server.
 version: Experience Manager as a Cloud Service
 role: Leader, User, Developer
@@ -37,3 +38,4 @@ In this walkthrough you _find_ a page using natural language search, _generate_ 
 
 {{aem-mcp-server-install}}
 
+For customer-managed OAuth credentials and capability-scoped access, see [Controlled access to the AEM MCP server](./controlled-access-to-aem-mcp-server.md).

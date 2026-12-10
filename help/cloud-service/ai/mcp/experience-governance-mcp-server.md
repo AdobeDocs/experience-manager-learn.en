@@ -1,5 +1,6 @@
 ---
 title: Check AEM content for brand compliance
+hold: true
 description: Learn how to evaluate AEM content against your brand guidelines and compliance requirements in natural language from your favorite chat-based AI application.
 version: Experience Manager as a Cloud Service
 role: Leader, User, Developer, Admin
@@ -43,6 +44,8 @@ The [AEM MCP Server](./overview.md) lets AEM practitioners or content authors ma
 ## Add the AEM MCP Server
 
 {{aem-mcp-server-install}}
+
+For customer-managed OAuth credentials and capability-scoped access, see [Controlled access to the AEM MCP server](./controlled-access-to-aem-mcp-server.md).
 
 ## Additional resources
 

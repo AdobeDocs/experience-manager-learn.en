@@ -1,5 +1,6 @@
 ---
 title: Run and debug AEM pipelines from your IDE
+hold: true
 description: Learn how to run pipelines, debug failures, and manage Cloud Manager programs, environments, and repositories directly from your IDE with AI tools.
 version: Experience Manager as a Cloud Service
 role: Admin, Developer
@@ -44,3 +45,5 @@ Register the following URL in your AI client:
 ```
 https://mcp.adobeaemcloud.com/adobe/mcp/cloudmanager
 ```
+
+For enterprise integrations using the unified AEM MCP Server, see [Controlled access to the AEM MCP server](./controlled-access-to-aem-mcp-server.md).

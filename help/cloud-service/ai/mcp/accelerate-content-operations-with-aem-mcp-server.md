@@ -1,5 +1,6 @@
 ---
 title: Create test content without leaving your IDE
+hold: true
 description: Learn how to create and update AEM test content in natural language, right from your IDE, so you can try out content-dependent features without breaking your flow to open the AEM UI or write low-level API code.
 version: Experience Manager as a Cloud Service
 role: Leader, User, Developer
@@ -51,6 +52,8 @@ In this tutorial you _review_ Adventure content fragment details, _update_ a fra
 This tutorial uses [Cursor IDE](https://www.cursor.com/) as an example agentic IDE; the same AEM MCP Server registration works in any MCP-compatible IDE or chat application.
 
 {{aem-mcp-server-install}}
+
+For customer-managed OAuth credentials and capability-scoped access, see [Controlled access to the AEM MCP server](./controlled-access-to-aem-mcp-server.md).
 
 Here's how to set it up in Cursor, using the manual registration URL from **Other MCP clients**:
 

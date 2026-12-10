@@ -47,6 +47,7 @@ nudge: true
     + [Run and debug pipelines](./ai/mcp/cloud-manager.md)
     + [Check brand compliance](./ai/mcp/experience-governance-mcp-server.md)
     + [Search AEM content](./ai/mcp/content-ai-mcp-server.md)
+    + {hide-from-toc} [Controlled access to AEM MCP Server](./ai/mcp/controlled-access-to-aem-mcp-server.md)
   + AI-assisted development {#ai-assisted-development}
     + [Overview](./ai/ai-assited-development/overview.md)
     + Setup{#setup}

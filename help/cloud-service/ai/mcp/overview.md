@@ -1,5 +1,6 @@
 ---
 title: AEM MCP Server
+hold: true
 description: The AEM Model Context Protocol (MCP) Server brings AEM into your preferred AI-powered IDE or chat-based application to streamline and accelerate your AEM work.
 version: Experience Manager as a Cloud Service
 role: Leader, User, Developer
@@ -64,7 +65,13 @@ The [AEM MCP Server section](https://experienceleague.adobe.com/en/docs/experien
 
 >[!NOTE]
 >
->Cloud Manager and Cloud Migration aren't part of `/aem` yet, so they still need their own registration. The [Domain-Specific MCP Servers](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service#mcp-servers-provided-by-aem) section has the details.
+>Cloud Manager and Cloud Migration are also available through the unified AEM MCP Server. The older domain-specific MCP servers are deprecated. See the [AEM MCP Server documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/mcp-support/using-mcp-with-aem-as-a-cloud-service#aem-mcp-server) for details.
+
+## Controlled access for enterprise integrations
+
+For enterprise integrations to limit access to specific AEM MCP capabilities, register customer-managed OAuth credentials in Adobe Developer Console and select the AEM MCP capabilities your application can use. Choose OAuth Server-to-Server for autonomous applications, or OAuth Web App or Single-Page App for applications acting on behalf of users. Operations remain subject to the user's or technical account's AEM permissions. This setup does not disable standard MCP connections.
+
+See [Controlled access to AEM MCP servers](./controlled-access-to-aem-mcp-server.md) for more details and a step-by-step walkthrough using Visual Studio Code, ChatGPT, and Claude.
 
 ## AEM MCP in action
 

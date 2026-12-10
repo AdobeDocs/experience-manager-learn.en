@@ -1,5 +1,6 @@
 ---
 title: Search and Analyze AEM Content with Natural Language
+hold: true
 description: Learn how to search and analyze AEM Content AI content sources in natural language from Coworker, without writing low-level API code or navigating the UI.
 version: Experience Manager as a Cloud Service
 role: Leader, User, Developer
@@ -38,6 +39,8 @@ topic_v2:
 Use the **Content AI MCP Server**, a companion to the [AEM MCP Server](./overview.md), from [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/using-mcp-with-aem-as-a-cloud-service) to search and analyze Content AI content sources in natural language, no low-level API code or UI navigation.
 
 In this tutorial you _discover_ available content sources, run _keyword_, _semantic_, and _hybrid_ searches, and use _generative search_ to get a synthesized answer, all from Coworker against a Content AI content source.
+
+For customer-managed OAuth access to the separate unified AEM MCP Server, see [Controlled access to the AEM MCP server](./controlled-access-to-aem-mcp-server.md).
 
 ## Tools and access
 
