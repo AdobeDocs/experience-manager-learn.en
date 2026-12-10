@@ -62,9 +62,7 @@ topic_v2:
 
 Create real time customizable templates for your banners and flyers using [!DNL Dynamic Media] templates, a WYSIWYG template editor. Publish your [!DNL Dynamic Media] template and use it in downstream applications. A [!DNL Dynamic Media] template includes image, text, shape, and countdown timer layers. Add parameters to the image, text, shape, and countdown timer layers of the template and use [[!DNL Dynamic Media] URLs](https://experienceleague.adobe.com/en/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) to reposition and resize the layer and update its content in real-time. 
 
-You can further activate this Dynamic Media Template natively within Adobe Journey optimizer to drive 1:1 personalisation. 
-
-Watch this video to learn more:
+You can further activate this Dynamic Media Template natively within Adobe Journey optimizer to drive 1:1 personalisation. Watch this video to learn more:
 
 >[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:26a8ad72-0169-4afb-a355-2e5785803eb5/play?playbacktype=hls&isletterboxed=true)
 
@@ -105,7 +103,7 @@ You will able to drive 1:1 personalisation in conversational tone using Adobe Co
 
 Watch this video to learn more:
 
->[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:97c98c24-838c-4ad8-a362-b593cc48edf7/play?playbacktype=hls&isletterboxed=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3510357)
 
 >[!NOTE]
 >
