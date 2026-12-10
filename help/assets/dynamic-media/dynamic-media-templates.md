@@ -62,7 +62,7 @@ topic_v2:
 
 Create real time customizable templates for your banners and flyers using [!DNL Dynamic Media] templates, a WYSIWYG template editor. Publish your [!DNL Dynamic Media] template and use it in downstream applications. A [!DNL Dynamic Media] template includes image, text, shape, and countdown timer layers. Add parameters to the image, text, shape, and countdown timer layers of the template and use [[!DNL Dynamic Media] URLs](https://experienceleague.adobe.com/en/docs/commerce-admin/content-design/wysiwyg/storage/catalog-urls-dynamic-media) to reposition and resize the layer and update its content in real-time. 
 
-You can further activate this Dynamic Media Template natively within Adobe Journey optimizer to drive 1:1 personalisation. Watch this video to learn more:
+You can further activate this Dynamic Media Template natively within Adobe Journey Optimizer (AJO) to drive 1:1 personalisation. Watch this video to learn more:
 
 >[!VIDEO](https://delivery-p49105-e258067.adobeaemcloud.com/adobe/assets/urn:aaid:aem:26a8ad72-0169-4afb-a355-2e5785803eb5/play?playbacktype=hls&isletterboxed=true)
 
@@ -97,11 +97,9 @@ Learn to create a [!DNL Dynamic Media] template step by step in this video:
 
 -->
 
-**AEM Dynamic Media Templates with Adobe Journey Optimiser (AJO) in Adobe Coworker - Design once, adapt to every moment at send and open time**
+## AEM Dynamic Media Templates with AJO in Adobe Coworker - Design once, adapt to every moment at send and open time {#dynamic-media-templates-ajo-coworker}
 
-You will able to drive 1:1 personalisation in conversational tone using Adobe Coworker.
-
-Watch this video to learn more:
+Explore how AEM Dynamic Media templates work with Adobe Journey Optimizer (AJO) in Adobe Coworker to create personalized content variations from a single design. The following video demonstrates how reusable templates simplify content adaptation without creating a separate design for every variation.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3510357)
 
