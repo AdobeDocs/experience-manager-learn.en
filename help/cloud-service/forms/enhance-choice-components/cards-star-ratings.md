@@ -13,19 +13,16 @@ badgeVersions: label="AEM Forms as a Cloud Service" before-title="false"
 
 # Customize Adaptive Forms choice components using the Style System
 
-The AEM Style System enables form authors to apply alternative
-visual presentations to existing Adaptive Forms Core Components
+The AEM Style System enables form authors to apply alternative visual presentations to existing Adaptive Forms Core Components
 without creating new components.
 
-In this tutorial, you learn how to use custom CSS and the AEM
-Style System to:
+In this tutorial, you learn how to use custom CSS and the AEM Style System to:
 
 * Display Checkbox Group options as selectable cards.
 * Display Radio Button Group options as selectable cards.
 * Transform a Radio Button Group into a star rating control.
 
-These customizations retain the existing native input controls
-and Adaptive Forms runtime.
+These customizations retain the existing native input controls and Adaptive Forms runtime.
 
 
 ## Prerequisites
@@ -38,8 +35,7 @@ and Adaptive Forms runtime.
 
 ## Download and deploy the sample client library
 
-The CSS required for the customizations described in this
-tutorial is available in the
+The CSS required for the customizations described in this tutorial is available in the
 [AEM Forms Component Enhancements GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements).
 
 1. Clone or download the GitHub repository.
@@ -61,18 +57,13 @@ The following CSS files provide the styles used in this tutorial:
 
 >[!NOTE]
 >
->If you have already deployed the client library while following
->the Display icons in Adaptive Forms choice components tutorial,
->you do not need to deploy it again, provided your installed
->version contains these styles.
+>If you have already deployed the client library while following the Display icons in Adaptive Forms choice components tutorial,
+>you do not need to deploy it again, provided your installed version contains these styles.
 
 ## Understand the AEM Style System
 
-The AEM Style System allows developers to define CSS classes
-that form authors can apply to components.
-
-The available styles are configured through component policies
-associated with Adaptive Form templates.
+The AEM Style System allows developers to define CSS classes that form authors can apply to components. 
+The available styles are configured through component policies associated with Adaptive Form templates.
 
 In this tutorial, we use the following CSS classes:
 
@@ -109,8 +100,7 @@ The CSS classes are defined in the sample client library.
 
 ![Checkbox Group Style System configuration](assets/checkbox-card-policy.png)
 
-Leaving Default CSS Classes empty ensures that the standard
-component appearance is retained unless the author explicitly
+Leaving Default CSS Classes empty ensures that the standard component appearance is retained unless the author explicitly
 selects the Card Layout style.
 
 ### Apply the Card Layout style
@@ -133,19 +123,13 @@ Create or open an Adaptive Form based on the configured template.
 
 ![Checkbox Group displayed as selectable cards](assets/checkbox-cards.png)
 
-Each option is displayed as an individual card.
-
-Selecting a card highlights its border and background.
-Users can select multiple cards because the underlying
-component retains its native checkbox controls.
+Each option is displayed as an individual card.Selecting a card highlights its border and background.Users can select multiple cards because the underlying component retains its native checkbox controls.
 
 ### Display icons inside checkbox cards
 
-You can combine the Card Layout style with the option icons
-customization.
+You can combine the Card Layout style with the option icons customization.
 
-Configure the Display Text of each option using the following
-convention:
+Configure the Display Text of each option using the following convention:
 
 ```text
 Display text|DAM asset path
@@ -166,15 +150,13 @@ Street Lights|/content/dam/city-icons/street-light.svg
 >Icons are optional. The Card Layout style works with both
 >text-only options and options configured with icons.
 
-Refer to the Display icons in Adaptive Forms choice components
-tutorial for instructions on uploading and configuring icons.
+Refer to the Display icons in Adaptive Forms choice components tutorial for instructions on uploading and configuring icons.
 
 ## Configure the Radio Button Group card layout
 
 ### Create the component policy
 
-Repeat the component policy configuration steps for the
-Radio Button component.
+Repeat the component policy configuration steps for the Radio Button component.
 
 Configure the following properties:
 
@@ -203,8 +185,7 @@ Leave **Default CSS Classes** empty and save the policy.
 1. Apply the **Card Layout** style.
 1. Preview the Adaptive Form.
 
-To display icons inside the cards, configure the Display Text
-as follows:
+To display icons inside the cards, configure the Display Text as follows:
 
 ```text
 Email|/content/dam/city-icons/email.svg
@@ -213,19 +194,15 @@ Mobile|/content/dam/city-icons/mobile-phone.svg
 
 ![Radio Button Group with selectable cards](assets/radio-button-cards.png)
 
-Unlike Checkbox Group cards, Radio Button Group cards allow
-only one option to be selected at a time.
+Unlike Checkbox Group cards, Radio Button Group cards allow only one option to be selected at a time.
 
-The existing Adaptive Forms runtime continues to manage the
-selected data value.
+The existing Adaptive Forms runtime continues to manage the selected data value.
 
 ## Create a star rating control
 
-The Radio Button Group Core Component can also be presented
-as a star rating control.
+The Radio Button Group Core Component can also be presented as a star rating control.
 
-This customization is useful for collecting customer
-satisfaction ratings, service feedback, and survey responses.
+This customization is useful for collecting customer satisfaction ratings, service feedback, and survey responses.
 
 ### Configure the rating options
 
@@ -249,8 +226,7 @@ satisfaction ratings, service feedback, and survey responses.
 
 >[!IMPORTANT]
 >
->Configure the rating options in ascending order. The CSS
->highlights the selected star and all preceding stars.
+>Configure the rating options in ascending order. The CSS highlights the selected star and all preceding stars.
 
 ### Configure the Star Rating style
 
@@ -274,8 +250,7 @@ The Layout style group should now contain the following styles:
 
 Ensure that **Styles can be combined** is unchecked.
 
-Card Layout and Star Rating are alternative presentations
-of the same component and should not be applied simultaneously.
+Card Layout and Star Rating are alternative presentations of the same component and should not be applied simultaneously.
 
 ![Radio Button Group policy with Card Layout and Star Rating](assets/radio-card-policy.png)
 
@@ -291,30 +266,23 @@ Save the policy.
 
 ![Radio Button Group displayed as a star rating control](assets/rating-configuration.png)
 
-The selected star and all preceding stars are highlighted
-in gold.
+The selected star and all preceding stars are highlighted in gold.
 
-The number of stars is determined by the number of configured
-radio button options.
+The number of stars is determined by the number of configured radio button options.
 
-You can configure a three-star, five-star, or ten-star rating
-scale without modifying the CSS.
+You can configure a three-star, five-star, or ten-star rating scale without modifying the CSS.
 
-No additional DAM assets are required for the star rating
-presentation.
+No additional DAM assets are required for the star rating presentation.
 
 ## Understand how the customization works
 
-The card layouts and star rating presentation are implemented
-using standard CSS.
+The card layouts and star rating presentation are implemented using standard CSS.
 
 ### Card layouts
 
-The card layouts use CSS Grid and Flexbox to arrange the
-existing checkbox and radio button options.
+The card layouts use CSS Grid and Flexbox to arrange the existing checkbox and radio button options.
 
-The CSS `:has()` selector detects the checked state of the
-native input and highlights the corresponding card.
+The CSS `:has()` selector detects the checked state of the native input and highlights the corresponding card.
 
 For example:
 
@@ -330,8 +298,7 @@ For example:
 
 ### Star rating
 
-The star rating implementation uses a CSS pseudo-element
-to generate a star symbol.
+The star rating implementation uses a CSS pseudo-element to generate a star symbol.
 
 ```css
 .af-star-rating
@@ -342,39 +309,29 @@ to generate a star symbol.
 }
 ```
 
-The CSS `:has()` selector and sibling selectors highlight
-the selected star and all preceding stars.
+The CSS `:has()` selector and sibling selectors highlight the selected star and all preceding stars.
 
-No additional JavaScript is required to manage card
-selection styling or star highlighting.
+No additional JavaScript is required to manage card selection styling or star highlighting.
 
-The underlying native checkbox and radio button controls
-remain responsible for selection.
+The underlying native checkbox and radio button controls remain responsible for selection.
 
 ## Verify the selected data values
 
-These customizations modify the visual presentation of the
-components without changing their configured data values.
+These customizations modify the visual presentation of the components without changing their configured data values.
 
-For example, to verify the selected star rating, execute
-the following expression in the browser console:
+For example, to verify the selected star rating, execute the following expression in the browser console:
 
 ```javascript
 guideBridge.resolveNode("$form.serviceRating").value;
 ```
 
-Selecting the fourth star returns the configured data
-value associated with the fourth option.
+Selecting the fourth star returns the configured data value associated with the fourth option.
 
 ## Publish the Adaptive Form
 
 Publish the Adaptive Form and any updated template policies.
 
-If the form uses icons, ensure that the corresponding DAM
-assets are also published.
-
-Verify that the custom styles are available and rendered
-correctly on the publish instance.
+If the form uses icons, ensure that the corresponding DAM assets are also published.Verify that the custom styles are available and rendered correctly on the publish instance.
 
 ## Troubleshooting
 
@@ -399,19 +356,13 @@ Before adopting these customizations in production, validate:
 * Form reset and submission behavior.
 * Compatibility with existing Adaptive Form themes.
 
-These customizations demonstrate alternative presentations
-of existing Adaptive Forms Core Components. They are not
-additional out-of-the-box component types.
+These customizations demonstrate alternative presentations of existing Adaptive Forms Core Components. They are not additional out-of-the-box component types.
 
 ## Summary
 
-In this tutorial, you learned how to use the AEM Style System
-and standard CSS to transform existing Adaptive Forms Core
-Components into selectable cards and star rating controls.
+In this tutorial, you learned how to use the AEM Style System and standard CSS to transform existing Adaptive Forms Core Components into selectable cards and star rating controls.
 
-By leveraging component policies, authors can select the
-desired presentation without creating new components or
-modifying the underlying Adaptive Forms runtime.
+By leveraging component policies, authors can select the desired presentation without creating new components or modifying the underlying Adaptive Forms runtime.
 
 ## Related resources
 

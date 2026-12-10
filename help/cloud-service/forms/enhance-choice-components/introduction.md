@@ -13,18 +13,11 @@ badgeVersions: label="AEM Forms as a Cloud Service" before-title="false"
 
 # Display icons in Adaptive Forms choice components
 
-Enhance the user experience of Adaptive Forms by displaying icons
-alongside the options in Drop-down, Checkbox Group, and Radio Button
-Group Core Components.
+Enhance the user experience of Adaptive Forms by displaying icons alongside the options in Drop-down, Checkbox Group, and Radio Button Group Core omponents.
 
-For example, a banking application can display country flags in a
-country selection drop-down, or a municipal service request form can
-display icons representing potholes, graffiti, and damaged street lights.
+For example, a banking application can display country flags in a country selection drop-down, or a municipal service request form can display icons representing potholes, graffiti, and damaged street lights.
 
-This tutorial demonstrates how to implement graphical options in AEM
-Forms as a Cloud Service using a reusable client library, without
-creating custom components or modifying the underlying Adaptive Forms
-runtime.
+This tutorial demonstrates how to implement graphical options in AEM Forms as a Cloud Service using a reusable client library, without creating custom components or modifying the underlying Adaptive Forms runtime.
 
 ![Adaptive Forms drop down with icons](assets/dropdown-icons.png)
 
@@ -40,8 +33,7 @@ runtime.
 The JavaScript and CSS required for this customization are available
 in the [AEM Forms Component Enhancements GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements).
 
-Perform the following steps to integrate the sample into your existing
-AEM project:
+Perform the following steps to integrate the sample into your existing AEM project:
 
 1. Clone or download the [GitHub repository.](https://github.com/gbedekar489/aem-forms-component-enhancements)
 1. Copy the `clientlib-forms-enhancements` folder into your project's
@@ -56,16 +48,14 @@ AEM project:
 1. Commit the changes to your project repository.
 1. Deploy the project using Cloud Manager.
 
-The following files in the sample client library are responsible for
-rendering and styling the option icons:
+The following files in the sample client library are responsible for rendering and styling the option icons:
 
 * `option-icons.js`
 * `option-icons.css`
 
 >[!NOTE]
 >
->The sample client library also contains other Adaptive Forms
->enhancements that are covered in separate tutorials.
+>The sample client library also contains other Adaptive Forms enhancements that are covered in separate tutorials.
 
 ## Upload the sample icons to AEM Assets
 
@@ -99,15 +89,12 @@ business requirements.
 
 ## Configure the option display text
 
-Adaptive Forms choice components use two properties to define
-their options:
+Adaptive Forms choice components use two properties to define their options:
 
-* **Data Value:** The underlying value associated with an option
-  when it is selected.
+* **Data Value:** The underlying value associated with an option when it is selected.
 * **Display Text:** The label displayed to the user.
 
-The sample client library uses the existing Display Text property
-to specify both the display label and an optional icon path.
+The sample client library uses the existing Display Text property to specify both the display label and an optional icon path.
 
 Use the following convention when configuring the Display Text:
 
@@ -121,17 +108,13 @@ For example:
 Pothole|/content/dam/city-icons/pothole.svg
 ```
 
-The pipe character (`|`) separates the display label from the
-icon path.
+The pipe character (`|`) separates the display label from the icon path.
 
-The custom JavaScript extracts these two values and displays
-the icon alongside the label.
+The custom JavaScript extracts these two values and displays the icon alongside the label.
 
 >[!NOTE]
 >
->The customization does not modify the configured Data Value.
->The existing Adaptive Forms runtime continues to manage
->selection, validation, and data binding.
+>The customization does not modify the configured Data Value.The existing Adaptive Forms runtime continues to manage selection, validation, and data >binding.
 
 ## Display icons in a Drop-down component
 
@@ -190,18 +173,13 @@ Save the component configuration.
 
 Preview the Adaptive Form and expand the drop-down.
 
-The icons appear alongside their corresponding options. When an
-option is selected, its icon and display text appear in the
-collapsed drop-down.
+The icons appear alongside their corresponding options. When an option is selected, its icon and display text appear in the collapsed drop-down.
 
 ![Drop-down displaying graphical options](assets/dropdown-icons.png)
 
 ## Display icons in a Checkbox Group
 
-Add a Checkbox Group component to the Adaptive Form.
-
-Configure the options using the same Display Text convention
-described in the previous section.
+Add a Checkbox Group component to the Adaptive Form.Configure the options using the same Display Text convention described in the previous section.
 
 For example:
 
@@ -217,9 +195,7 @@ Specify a corresponding Data Value for each option.
 
 Save the configuration and preview the form.
 
-The icons appear alongside the existing checkbox controls.
-Users can select multiple options, and the Adaptive Forms
-runtime continues to maintain the selected data values.
+The icons appear alongside the existing checkbox controls.Users can select multiple options, and the Adaptive Forms runtime continues to maintain the selected data values.
 
 ![Checkbox Group displaying icons](assets/checkbox-icons.png)
 
@@ -261,9 +237,7 @@ Mobile|/content/dam/city-icons/mobile-phone.svg
 
 Save the configuration and preview the form.
 
-The Email and Mobile options appear with their respective icons.
-The existing radio buttons continue to provide single-selection
-behavior.
+The Email and Mobile options appear with their respective icons.The existing radio buttons continue to provide single-selection behavior.
 
 ![Radio Button Group displaying icons](assets/radio-button-icons.png)
 
@@ -271,8 +245,7 @@ behavior.
 
 Icons are optional.
 
-To display an option without an icon, specify only the Display Text
-without the pipe delimiter or DAM asset path.
+To display an option without an icon, specify only the Display Text without the pipe delimiter or DAM asset path.
 
 For example:
 
@@ -280,16 +253,13 @@ For example:
 Other
 ```
 
-A form can contain multiple choice components with different icons,
-as well as standard choice components without icons.
+A form can contain multiple choice components with different icons,as well as standard choice components without icons.
 
-No additional JavaScript configuration is required for each
-component instance.
+No additional JavaScript configuration is required for each component instance.
 
 ## Understand how the customization works
 
-The customization uses standard browser technologies to enhance
-the presentation of existing Adaptive Forms Core Components.
+The customization uses standard browser technologies to enhance the presentation of existing Adaptive Forms Core Components.
 
 The JavaScript performs the following operations:
 
@@ -302,72 +272,55 @@ The JavaScript performs the following operations:
 
 ### Drop-down rendering
 
-For the Drop-down component, the implementation uses the modern
-HTML customizable select capability.
+For the Drop-down component, the implementation uses the modern HTML customizable select capability.
 
-The CSS property `appearance: base-select` enables graphical
-options on supported browsers.
+The CSS property `appearance: base-select` enables graphical options on supported browsers.
 
-The HTML `selectedcontent` element displays the content associated
-with the selected option.
+The HTML `selectedcontent` element displays the content associated with the selected option.
 
-The implementation retains the native HTML select element instead
-of replacing it with a third-party drop-down widget.
+The implementation retains the native HTML select element instead of replacing it with a third-party drop-down widget.
 
 ### Checkbox and radio button rendering
 
-Checkbox Group and Radio Button Group components use native
-HTML labels, which already support image elements.
+Checkbox Group and Radio Button Group components use native HTML labels, which already support image elements.
 
-The sample JavaScript inserts an image alongside the existing
-input control and display label.
+The sample JavaScript inserts an image alongside the existing input control and display label.
 
 ### Handle dynamic option updates
 
-A `MutationObserver` detects changes to the rendered components
-and reapplies the icon rendering logic when necessary.
+A `MutationObserver` detects changes to the rendered components and reapplies the icon rendering logic when necessary.
 
-The customization does not introduce a new component property,
-custom Sling Model, or HTL override.
+The customization does not introduce a new component property,custom Sling Model, or HTL override.
 
 ## Verify the selected data values
 
-The customization changes the visual presentation of the options
-without changing their configured Data Values.
+The customization changes the visual presentation of the options without changing their configured Data Values.
 
-For example, selecting Email in a Radio Button Group named
-`contactDetails` can be verified using the following browser
-console expression:
+For example, selecting Email in a Radio Button Group named `contactDetails` can be verified using the following browser console expression:
 
 ```javascript
 guideBridge.resolveNode("$form.contactDetails").value;
 ```
 
-When the Data Value is configured as `EMAIL`, the expected
-result is:
+When the Data Value is configured as `EMAIL`, the expected result is:
 
 ```text
 EMAIL
 ```
 
-The existing Adaptive Forms runtime continues to manage the
-selected value.
+The existing Adaptive Forms runtime continues to manage the selected value.
 
 ## Browser compatibility
 
-Graphical Drop-down options require browser support for the
-customizable select capability.
+Graphical Drop-down options require browser support for the customizable select capability.
 
-On browsers without this capability, the sample implementation
-is designed to display text labels without icons.
+On browsers without this capability, the sample implementation is designed to display text labels without icons.
 
-Checkbox Group and Radio Button Group icons do not depend on
-customizable select support.
+Checkbox Group and Radio Button Group icons do not depend on customizable select support.
 
 >[!NOTE]
 >
->Validate the customization against the browsers supported
->by your application.
+>Validate the customization against the browsers supported by your application.
 
 ## Troubleshooting
 
@@ -381,13 +334,9 @@ customizable select support.
 
 ## Implementation considerations
 
-The sample demonstrates a presentation-layer customization
-of Adaptive Forms Core Components.
+The sample demonstrates a presentation-layer customization of Adaptive Forms Core Components.
 
-The icon path is stored as part of the existing `enumNames`
-property. Applications that consume display labels in rules,
-localization workflows, generated documents, or integrations
-should account for this convention.
+The icon path is stored as part of the existing `enumNames`property. Applications that consume display labels in rules,localization workflows, generated documents, or integrations should account for this convention.
 
 Before adopting the customization in production, validate:
 
@@ -406,13 +355,9 @@ Before adopting the customization in production, validate:
 
 ## Summary
 
-In this tutorial, you learned how to display icons in Drop-down,
-Checkbox Group, and Radio Button Group Core Components using
-a reusable client library.
+In this tutorial, you learned how to display icons in Drop-down,Checkbox Group, and Radio Button Group Core Components using a reusable client library.
 
-By leveraging standard HTML, JavaScript, and CSS, you can enhance
-the visual presentation of existing Adaptive Forms Core Components
-while preserving their configured data values and runtime behavior.
+By leveraging standard HTML, JavaScript, and CSS, you can enhance the visual presentation of existing Adaptive Forms Core Components while preserving their configured data values and runtime behavior.
 
 ## Related resources
 
