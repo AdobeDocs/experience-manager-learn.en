@@ -30,16 +30,13 @@ This tutorial demonstrates how to implement graphical options in AEM Forms as a 
 
 ## Download and deploy the sample client library
 
-The JavaScript and CSS required for this customization are available
-in the [AEM Forms Component Enhancements GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements).
+The JavaScript and CSS required for this customization are available in the [AEM Forms Component Enhancements GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements).
 
 Perform the following steps to integrate the sample into your existing AEM project:
 
 1. Clone or download the [GitHub repository.](https://github.com/gbedekar489/aem-forms-component-enhancements)
-1. Copy the `clientlib-forms-enhancements` folder into your project's
-   clientlibs directory under the `ui.apps` module.
-1. Include the following client library category in your application's
-   base client library configuration:
+1. Copy the `clientlib-forms-enhancements` folder into your project's clientlibs directory under the `ui.apps` module.
+1. Include the following client library category in your application's base client library configuration:
 
    ```text
    aemforms.enhancements
@@ -59,8 +56,7 @@ The following files in the sample client library are responsible for rendering a
 
 ## Upload the sample icons to AEM Assets
 
-The sample SVG icons used in this tutorial are available in the
-[GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements/tree/main/assets/icons/city-icons).
+The sample SVG icons used in this tutorial are available in the [GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements/tree/main/assets/icons/city-icons).
 
 1. Download the sample icons from the GitHub repository.
 1. Navigate to **Assets > Files** in your AEM author instance.
@@ -80,8 +76,7 @@ The resulting DAM structure should be as follows:
 
 ![Sample SVG icons stored in AEM Assets](assets/dam-icons.png)
 
-You can also use your own SVG or PNG images to meet your
-business requirements.
+You can also use your own SVG or PNG images to meet your business requirements.
 
 >[!IMPORTANT]
 >

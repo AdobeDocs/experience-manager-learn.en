@@ -30,8 +30,7 @@ These customizations retain the existing native input controls and Adaptive Form
 * AEM Forms as a Cloud Service.
 * An AEM project using Adaptive Forms Core Components.
 * Access to Cloud Manager.
-* Permissions to configure Adaptive Form templates and
-  component policies.
+* Permissions to configure Adaptive Form templates component policies.
 
 ## Download and deploy the sample client library
 
@@ -39,10 +38,8 @@ The CSS required for the customizations described in this tutorial is available 
 [AEM Forms Component Enhancements GitHub repository](https://github.com/gbedekar489/aem-forms-component-enhancements).
 
 1. Clone or download the GitHub repository.
-1. Copy the `clientlib-forms-enhancements` folder into your
-   project's clientlibs directory under the `ui.apps` module.
-1. Embed the following category in your application's base
-   client library configuration:
+1. Copy the `clientlib-forms-enhancements` folder into your project's clientlibs directory under the `ui.apps` module.
+1. Embed the following category in your application's base client library configuration:
 
    ```text
    aemforms.enhancements
@@ -173,7 +170,7 @@ Leave **Default CSS Classes** empty and save the policy.
 
 ### Apply the Card Layout style
 
-1. Add a Radio Button Group component to the Adaptive Form.
+1. Add a Radio Button component to the Adaptive Form.
 1. Set the title to **Contact me**.
 1. Configure the following options:
 
@@ -192,7 +189,7 @@ Email|/content/dam/city-icons/email.svg
 Mobile|/content/dam/city-icons/mobile-phone.svg
 ```
 
-![Radio Button Group with selectable cards](assets/radio-button-cards.png)
+![Radio Button with selectable cards](assets/radio-button-cards.png)
 
 Unlike Checkbox Group cards, Radio Button Group cards allow only one option to be selected at a time.
 
@@ -222,7 +219,7 @@ This customization is useful for collecting customer satisfaction ratings, servi
 
 1. Save the component configuration.
 
-![Configure Radio Button Group rating options](assets/rating-configuration.png)
+![Configure Radio Button  rating options](assets/rating-configuration.png)
 
 >[!IMPORTANT]
 >
@@ -252,7 +249,7 @@ Ensure that **Styles can be combined** is unchecked.
 
 Card Layout and Star Rating are alternative presentations of the same component and should not be applied simultaneously.
 
-![Radio Button Group policy with Card Layout and Star Rating](assets/radio-card-policy.png)
+![Radio Button policy with Card Layout and Star Rating](assets/radio-card-policy.png)
 
 Save the policy.
 
