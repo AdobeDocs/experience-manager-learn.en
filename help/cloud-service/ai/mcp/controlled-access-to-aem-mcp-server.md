@@ -136,17 +136,18 @@ You learn how to:
 
    ![Select the AEM MCP Sites card](./assets/aem-mcp-select-sites-api.png)
 
-1. Follow the tab for your authentication method in the next section.
+1. Next, configure the OAuth credentials. From the next section, select the tab for your authentication method and follow the steps to configure the credentials and connect to AEM MCP.
 
-This tutorial uses one project to demonstrate all three credential types. For production applications, use a separate project for each application so you can manage credentials independently. Configure only the method your application uses.
+This tutorial uses one Adobe Developer Console project to demonstrate all three credential types. 
+
+For production applications, use a separate project for each application so you can manage credentials independently. Configure only the method your application uses.
 
 ## Configure OAuth credentials and connect to AEM MCP
 
-Use the following AEM MCP server URL for each example:
 
-```text
-https://mcp.adobeaemcloud.com/adobe/mcp/aem
-```
+There are three authentication methods you can use to connect to AEM MCP: OAuth Server-to-Server, OAuth Web App, and OAuth Single Page App. 
+
+Select the appropriate **tab** below for your authentication method.
 
 >[!BEGINTABS]
 
