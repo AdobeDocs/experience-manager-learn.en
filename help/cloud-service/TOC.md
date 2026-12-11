@@ -360,7 +360,11 @@ nudge: true
     + Enhance choice components{#enhance-choice-components}
         + [Display icons in choice components](./forms/enhance-choice-components/introduction.md)
         + [Display options as selectable cards and star ratings](./forms/enhance-choice-components/cards-star-ratings.md)
-        
+    + Ready-to-use Core Component enhancements{#core-components-enhancements}
+        + [Overview](./forms/core-components-enhancements/overview.md)
+        + [Address autocomplete and location picker](./forms/core-components-enhancements/overview.md)
+        + [Display icons in choice components](./forms/core-components-enhancements/display-icons-in-choice-components.md)
+        + [Display options as selectable cards and star ratings](./forms/core-components-enhancements/cards-star-ratings.md)
     + Embed-PDF-Componenet{#embed-pdf-component}
         + [1- Introduction](./forms/embed-pdf-component/introduction.md)
         + [2- Integrate the component](./forms/embed-pdf-component/integrate.md)
