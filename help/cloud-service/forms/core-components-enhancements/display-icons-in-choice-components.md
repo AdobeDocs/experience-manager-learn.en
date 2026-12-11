@@ -201,7 +201,7 @@ Before using the enhancement in production, validate browser compatibility, acce
 ## Related resources
 
 * [Ready-to-use Core Component enhancements](../core-components-enhancements/overview.md)
-* [Display options as selectable cards and star ratings](../choice-component-styles/card-layouts-and-star-ratings.md)
+* [Display options as selectable cards and star ratings](../core-components-enhancements/cards-star-ratings.md)
 * [Adaptive Forms Drop-down Core Component](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/drop-down-list)
 * [Adaptive Forms Checkbox Group Core Component](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/checkbox-group)
 * [Adaptive Forms Radio Button Core Component](https://experienceleague.adobe.com/en/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/radio-button)

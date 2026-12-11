@@ -119,7 +119,7 @@ You can combine the Card Layout style with the option icons enhancement to displ
 
 ![Checkbox cards displaying icons](assets/checkbox-cards-with-icons.png)
 
-Refer to [Display icons in Adaptive Forms choice components](../icons-in-choice-components/option-icons.md) for instructions on uploading and configuring icons.
+Refer to [Display icons in Adaptive Forms choice components](../core-components-enhancements/display-icons-in-choice-components.md) for instructions on uploading and configuring icons.
 
 ## Create a star rating control
 
@@ -189,5 +189,5 @@ Before using the enhancements in production, validate browser compatibility, res
 ## Related resources
 
 * [Ready-to-use Core Component enhancements](../core-components-enhancements/overview.md)
-* [Display icons in Adaptive Forms choice components](../icons-in-choice-components/option-icons.md)
+* [Display icons in Adaptive Forms choice components](../core-components-enhancements/display-icons-in-choice-components.md)
 * [AEM Style System](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/authoring/page-editor/style-system)
