@@ -50,3 +50,15 @@ Use the AI-assisted Experience Modernization Console to:
 - Analyze site patterns and plan your migration.
 - Generate blocks and migrate content and styles.
 - Connect your code repository, preview results, and refine designs before committing changes.
+
+## Reproduce your brand designs in AEM Sites
+
+Learn how Experience Modernization Agent helps you reproduce your brand designs in AEM Sites. See how the agent streamlines design reproduction while preserving the visual details that define your brand.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510405/?learn=on&enablevpops)
+
+## Scale website creation with reusable blocks
+
+Learn how Adobe Experience Manager (AEM) enables scalable website creation by utilizing reusable blocks and the Experience Modernization Agent. This approach streamlines content management, reduces redundancy, and improves efficiency. Explore how these tools support faster delivery and consistent user experiences across digital platforms.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510443/?learn=on&enablevpops)
