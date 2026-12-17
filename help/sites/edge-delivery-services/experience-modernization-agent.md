@@ -61,4 +61,10 @@ Learn how Experience Modernization Agent helps you reproduce your brand designs 
 
 Learn how Adobe Experience Manager (AEM) enables scalable website creation by utilizing reusable blocks and the Experience Modernization Agent. This approach streamlines content management, reduces redundancy, and improves efficiency. Explore how these tools support faster delivery and consistent user experiences across digital platforms.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510443/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510443/?learn=on&enabls)
+
+## Validate and refine modernized experiences
+
+Learn how Experience Modernization Agent helps your team validate and refine migrated pages before they go live. Preview pages side by side with the original, run a visual critique to find differences in images, spacing, and typography, and let the agent apply fixes. Then review the code diff, stage the approved files, and create a GitHub pull request for your standard approval process.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510609/?learn=on&enablevpops)
